@@ -9,6 +9,9 @@ MALLOC_SCUDO_TSDS_MAX := true
 PRODUCT_DEXPREOPT_SPEED_APPS += \
     Settings
 
+PRODUCT_PRODUCT_PROPERTIES += \
+    dalvik.vm.dex2oat64.enabled=true
+
 PRODUCT_PACKAGES += \
     scalar-component-overrides.xml
 
