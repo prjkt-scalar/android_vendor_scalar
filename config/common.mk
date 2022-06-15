@@ -5,6 +5,10 @@ include vendor/scalar/config/version.mk
 
 MALLOC_SCUDO_TSDS_MAX := true
 
+# ART
+PRODUCT_DEXPREOPT_SPEED_APPS += \
+    Settings
+
 PRODUCT_PACKAGES += \
     scalar-component-overrides.xml
 
