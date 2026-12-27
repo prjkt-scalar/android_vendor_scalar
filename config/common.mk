@@ -11,7 +11,7 @@ PRODUCT_PACKAGES += \
 ifneq ($(SCALAR_UPDATER_URL),)
 PRODUCT_PRODUCT_PROPERTIES += \
     lineage.updater.uri=$(SCALAR_UPDATER_URL)
-else
+else ifeq ($(SCALAR_OFFICIAL),)
 PRODUCT_PACKAGES := $(filter-out Updater,$(PRODUCT_PACKAGES))
 endif
 
