@@ -4,3 +4,6 @@
 include vendor/scalar/config/version.mk
 
 MALLOC_SCUDO_TSDS_MAX := true
+
+PRODUCT_PACKAGES += \
+    scalar-component-overrides.xml

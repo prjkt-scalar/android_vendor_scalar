@@ -1,0 +1,6 @@
+prebuilt_etc {
+    name: "scalar-component-overrides.xml",
+    product_specific: true,
+    src: "etc/scalar-component-overrides.xml",
+    sub_dir: "sysconfig",
+}
