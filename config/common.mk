@@ -32,3 +32,7 @@ endif
 PRODUCT_PACKAGES += \
     LMOFreeform \
     LMOFreeformSidebar
+
+# Live wallpaper
+PRODUCT_PACKAGES += \
+    ScalarField
