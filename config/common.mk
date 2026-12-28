@@ -28,6 +28,10 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/android.hardware.biometrics.face.xml
 endif
 
+# Overlays
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/scalar/overlay
+PRODUCT_PACKAGE_OVERLAYS += vendor/scalar/overlay
+
 # Sidebar
 PRODUCT_PACKAGES += \
     LMOFreeform \

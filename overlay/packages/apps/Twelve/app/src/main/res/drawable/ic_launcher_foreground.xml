@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The Scalar Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M33.9,70.1C32.9,65.9 37.3,62.3 42.5,62.3C46.5,62.3 48.9,64.3 49.1,66.9C49.5,71.5 45.1,74.7 40.5,74.7C36.9,74.7 34.5,73.1 33.9,70.1Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="38"
+                android:startY="30"
+                android:endX="70"
+                android:endY="78"
+                android:startColor="#F15E87"
+                android:endColor="#CF3A69" />
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M57.9,65.1C56.9,60.9 61.3,57.3 66.5,57.3C70.5,57.3 72.9,59.3 73.1,61.9C73.5,66.5 69.1,69.7 64.5,69.7C60.9,69.7 58.5,68.1 57.9,65.1Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="38"
+                android:startY="30"
+                android:endX="70"
+                android:endY="78"
+                android:startColor="#F15E87"
+                android:endColor="#CF3A69" />
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M44.1,39.6A4,4 0 0 1 47.3,35.7L69.3,31.1A3.2,3.2 0 0 1 73.1,34.2V63.5H68.1V44.3L49.1,48.3V68.5H44.1Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="38"
+                android:startY="30"
+                android:endX="70"
+                android:endY="78"
+                android:startColor="#F15E87"
+                android:endColor="#CF3A69" />
+        </aapt:attr>
+    </path>
+</vector>

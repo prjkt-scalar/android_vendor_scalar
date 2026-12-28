@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The Scalar Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M57,33.5C57,31.84 55.66,30.5 54,30.5C52.34,30.5 51,31.84 51,33.5L51,74.5C51,76.16 52.34,77.5 54,77.5C55.66,77.5 57,76.16 57,74.5L57,33.5ZM43,38C44.66,38 46,39.34 46,41L46,67C46,68.66 44.66,70 43,70C41.34,70 40,68.66 40,67L40,41C40,39.34 41.34,38 43,38ZM65,38C66.66,38 68,39.34 68,41L68,67C68,68.66 66.66,70 65,70C63.34,70 62,68.66 62,67L62,41C62,39.34 63.34,38 65,38ZM32,47C33.66,47 35,48.34 35,50L35,58C35,59.66 33.66,61 32,61C30.34,61 29,59.66 29,58L29,50C29,48.34 30.34,47 32,47ZM79,50C79,48.34 77.66,47 76,47C74.34,47 73,48.34 73,50L73,58C73,59.66 74.34,61 76,61C77.66,61 79,59.66 79,58L79,50Z"
+        android:fillType="evenOdd" />
+</vector>

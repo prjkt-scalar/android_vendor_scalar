@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The Scalar Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M40,36.5H42.5L45.2,33.2A4.5,4.5 0 0 1 48.7,31.5H59.3A4.5,4.5 0 0 1 62.8,33.2L65.5,36.5H68A11,11 0 0 1 79,47.5V65A11,11 0 0 1 68,76H40A11,11 0 0 1 29,65V47.5A11,11 0 0 1 40,36.5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="38"
+                android:startY="30"
+                android:endX="70"
+                android:endY="78"
+                android:startColor="#646F83"
+                android:endColor="#3E4B65" />
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,43.5H54C60.63,43.5 66,48.87 66,55.5V55.5C66,62.13 60.63,67.5 54,67.5H54C47.37,67.5 42,62.13 42,55.5V55.5C42,48.87 47.37,43.5 54,43.5Z" />
+    <path
+        android:fillColor="#99A0AE"
+        android:pathData="M54,47.9H54C58.2,47.9 61.6,51.3 61.6,55.5V55.5C61.6,59.7 58.2,63.1 54,63.1H54C49.8,63.1 46.4,59.7 46.4,55.5V55.5C46.4,51.3 49.8,47.9 54,47.9Z" />
+</vector>

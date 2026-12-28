@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The Scalar Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <background>
+        <vector
+            android:width="108dp"
+            android:height="108dp"
+            android:viewportWidth="108"
+            android:viewportHeight="108">
+            <path
+                android:pathData="M0,0H108V108H0Z">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:type="linear"
+                        android:startX="30"
+                        android:startY="22"
+                        android:endX="78"
+                        android:endY="86"
+                        android:startColor="#F1F5FC"
+                        android:endColor="#D1DBF5" />
+                </aapt:attr>
+            </path>
+            <path
+                android:pathData="M54,30.5H54C66.98,30.5 77.5,41.02 77.5,54V54C77.5,66.98 66.98,77.5 54,77.5H54C41.02,77.5 30.5,66.98 30.5,54V54C30.5,41.02 41.02,30.5 54,30.5Z">
+                <aapt:attr name="android:fillColor">
+                    <gradient
+                        android:type="linear"
+                        android:startX="38"
+                        android:startY="30"
+                        android:endX="70"
+                        android:endY="78"
+                        android:startColor="#5D83DD"
+                        android:endColor="#3860C1" />
+                </aapt:attr>
+            </path>
+        </vector>
+    </background>
+    <foreground>
+        <layer-list>
+            <item>
+                <rotate
+                    android:fromDegrees="300"
+                    android:pivotX="50%"
+                    android:pivotY="50%"
+                    android:toDegrees="5300">
+                    <vector
+                        android:width="108dp"
+                        android:height="108dp"
+                        android:viewportWidth="108"
+                        android:viewportHeight="108">
+                        <path
+                            android:fillColor="#FFFFFF"
+                            android:pathData="M54,42H54C55.33,42 56.4,43.07 56.4,44.4V54C56.4,55.33 55.33,56.4 54,56.4H54C52.67,56.4 51.6,55.33 51.6,54V44.4C51.6,43.07 52.67,42 54,42Z" />
+                    </vector>
+                </rotate>
+            </item>
+            <item>
+                <rotate
+                    android:fromDegrees="60"
+                    android:pivotX="50%"
+                    android:pivotY="50%"
+                    android:toDegrees="60060">
+                    <vector
+                        android:width="108dp"
+                        android:height="108dp"
+                        android:viewportWidth="108"
+                        android:viewportHeight="108">
+                        <path
+                            android:fillColor="#FFFFFF"
+                            android:pathData="M54,37H54C55.33,37 56.4,38.07 56.4,39.4V54C56.4,55.33 55.33,56.4 54,56.4H54C52.67,56.4 51.6,55.33 51.6,54V39.4C51.6,38.07 52.67,37 54,37Z" />
+                    </vector>
+                </rotate>
+            </item>
+        </layer-list>
+    </foreground>
+    <monochrome>
+        <layer-list>
+            <item>
+                <rotate
+                    android:fromDegrees="300"
+                    android:pivotX="50%"
+                    android:pivotY="50%"
+                    android:toDegrees="5300">
+                    <vector
+                        android:width="108dp"
+                        android:height="108dp"
+                        android:viewportWidth="108"
+                        android:viewportHeight="108">
+                        <path
+                            android:fillColor="#FFFFFF"
+                            android:pathData="M54,30.5H54C66.98,30.5 77.5,41.02 77.5,54V54C77.5,66.98 66.98,77.5 54,77.5H54C41.02,77.5 30.5,66.98 30.5,54V54C30.5,41.02 41.02,30.5 54,30.5ZM54,34H54C65.05,34 74,42.95 74,54V54C74,65.05 65.05,74 54,74H54C42.95,74 34,65.05 34,54V54C34,42.95 42.95,34 54,34Z"
+                            android:fillType="evenOdd" />
+                        <path
+                            android:fillColor="#FFFFFF"
+                            android:pathData="M54,42H54C55.33,42 56.4,43.07 56.4,44.4V54C56.4,55.33 55.33,56.4 54,56.4H54C52.67,56.4 51.6,55.33 51.6,54V44.4C51.6,43.07 52.67,42 54,42Z" />
+                    </vector>
+                </rotate>
+            </item>
+            <item>
+                <rotate
+                    android:fromDegrees="60"
+                    android:pivotX="50%"
+                    android:pivotY="50%"
+                    android:toDegrees="60060">
+                    <vector
+                        android:width="108dp"
+                        android:height="108dp"
+                        android:viewportWidth="108"
+                        android:viewportHeight="108">
+                        <path
+                            android:fillColor="#FFFFFF"
+                            android:pathData="M54,37H54C55.33,37 56.4,38.07 56.4,39.4V54C56.4,55.33 55.33,56.4 54,56.4H54C52.67,56.4 51.6,55.33 51.6,54V39.4C51.6,38.07 52.67,37 54,37Z" />
+                    </vector>
+                </rotate>
+            </item>
+        </layer-list>
+    </monochrome>
+</adaptive-icon>

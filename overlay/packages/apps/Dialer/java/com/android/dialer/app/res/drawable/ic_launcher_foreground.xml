@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The Scalar Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="51.2"
+        android:translateY="56.8"
+        android:rotation="-135"
+        android:scaleX="1.12"
+        android:scaleY="1.12">
+        <path
+            android:fillColor="#1E9F64"
+            android:pathData="M-20.5,1.5C-20.5,-13.5 20.5,-13.5 20.5,1.5V6C20.5,8.8 18.6,10.4 16,10.1L10.6,9.4C8.2,9.1 6.9,7.6 6.9,5.2V1.2C2.6,-0.2 -2.6,-0.2 -6.9,1.2V5.2C-6.9,7.6 -8.2,9.1 -10.6,9.4L-16,10.1C-18.6,10.4 -20.5,8.8 -20.5,6Z" />
+    </group>
+</vector>

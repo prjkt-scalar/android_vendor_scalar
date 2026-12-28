@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 The Scalar Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#ADA5F2"
+        android:pathData="M54,31H54C60.08,31 65,35.92 65,42V42C65,48.08 60.08,53 54,53H54C47.92,53 43,48.08 43,42V42C43,35.92 47.92,31 54,31Z" />
+    <path
+        android:pathData="M32,72.5C32,63.5 42,57.5 54,57.5C66,57.5 76,63.5 76,72.5C76,75 74.3,76.5 72,76.5H36C33.7,76.5 32,75 32,72.5Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="38"
+                android:startY="30"
+                android:endX="70"
+                android:endY="78"
+                android:startColor="#8275EC"
+                android:endColor="#5D52D0" />
+        </aapt:attr>
+    </path>
+</vector>
