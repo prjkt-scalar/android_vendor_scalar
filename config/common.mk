@@ -22,6 +22,11 @@ else ifeq ($(SCALAR_OFFICIAL),)
 PRODUCT_PACKAGES := $(filter-out Updater,$(PRODUCT_PACKAGES))
 endif
 
+# GMS
+ifneq ($(SCALAR_OFFICIAL),)
+include vendor/gms_spoof/config.mk
+endif
+
 # Face unlock
 TARGET_FACE_UNLOCK_SUPPORTED ?= true
 ifeq ($(TARGET_FACE_UNLOCK_SUPPORTED),true)
