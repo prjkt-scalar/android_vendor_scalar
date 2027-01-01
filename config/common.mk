@@ -48,6 +48,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/scalar/overlay
 PRODUCT_PACKAGE_OVERLAYS += vendor/scalar/overlay
 
+# Sandbox
+PRODUCT_PACKAGES += \
+    Sandbox
+
 # Sidebar
 PRODUCT_PACKAGES += \
     LMOFreeform \
